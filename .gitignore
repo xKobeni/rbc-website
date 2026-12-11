@@ -1,0 +1,5 @@
+.vercel
+.env*
+
+# The APK lives on Vercel Blob, not in this repo (GitHub rejects files over 100 MiB).
+downloads/*.apk

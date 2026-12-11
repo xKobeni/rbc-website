@@ -1,0 +1,12 @@
+RBC.apk in this folder is the local upload SOURCE ONLY. It is excluded from git and
+from Vercel deploys (.gitignore / .vercelignore) because it is over 100 MB.
+
+The website does not serve this file. All download buttons point at the public
+Vercel Blob URL in index.html:
+
+https://l1wigf5nz0zallyr.public.blob.vercel-storage.com/RBC.apk?download=1
+
+To publish a new build:
+1. Replace RBC.apk here with the tested, signed build.
+2. npx vercel blob put downloads/RBC.apk --access public --pathname RBC.apk --content-type application/vnd.android.package-archive --force
+3. Bump ?v= on the three links in index.html so caches pick up the new file.

@@ -1,0 +1,3 @@
+# The APK lives on Vercel Blob, not in this site folder (Vercel CLI uploads are
+# limited to 100 MB and GitHub rejects files over 100 MiB).
+downloads/*.apk
