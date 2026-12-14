@@ -41,3 +41,62 @@ details[open] > p { animation:rise-in .22s ease-out both; }
 [data-apk][aria-disabled="true"] { opacity:.65; cursor:not-allowed; box-shadow:none; transform:none; }
 .download-brand p { font-size:12px; }
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; } .js .reveal.waiting { opacity:1; transform:none; } .reading-progress { display:none; } }
+
+.nav-links a,
+.platform-list .text-link,
+.section-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.nav-toggle,
+.phone-tabs button {
+  min-height: 44px;
+}
+
+.nav-toggle { min-width: 44px; }
+.hero .actions { gap: 12px; }
+.platform-list .text-link { margin-top: 4px; }
+.section-action { margin-top: 8px; }
+.inline-link { color: var(--plum); text-decoration: underline; text-underline-offset: 3px; }
+.js .reveal.waiting:focus-within { opacity: 1; transform: none; }
+
+.release-versions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 26px;
+  margin: 20px 0 0;
+  font-size: 13px;
+}
+
+.release-versions dt { font-weight: 650; }
+.release-versions dd { margin: 2px 0 0; color: var(--muted); }
+.install-option + .install-option { border-top: 1px solid var(--line); padding-top: 18px; margin-top: 18px; }
+.install-option ol { margin-bottom: 0; }
+.install-option strong { color: var(--dark); }
+.wallet .eye { min-width: 44px; min-height: 44px; display: grid; place-items: center; margin: -7px -8px 0 3px; }
+
+@media (max-width: 700px) {
+  .nav-toggle { display: none; }
+  .nav:not(.nav-ready) { position: static; }
+  .nav:not(.nav-ready) .nav-inner { height: auto; flex-wrap: wrap; gap: 4px; padding-block: 12px; }
+  .nav-links { position: static; display: flex; flex-direction: row; flex-wrap: wrap; padding: 0; border: 0; gap: 0 17px; }
+  .nav-links a { padding: 0; }
+  .nav-ready .nav-toggle { display: block; }
+  .nav-ready .nav-links {
+    position: absolute;
+    display: none;
+    flex-direction: column;
+    top: 68px;
+    padding: 8px 20px 16px;
+    border-bottom: 1px solid var(--line);
+    max-height: calc(100dvh - 68px);
+    overflow: auto;
+  }
+  .nav-ready .nav-links.open { display: flex; }
+}
+
+@media (max-width: 380px) {
+  .hero .actions > .btn { flex: 1 1 auto; }
+}

@@ -1,6 +1,25 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#ffffff" name="theme-color"/><meta content="Royal Budgeting Companion, a personal budgeting and financial awareness project for Royal British College." name="description"/><title>Royal Budgeting Companion | RBC</title><link href="styles.css" rel="stylesheet"/><link href="assets/school-logo.png" rel="icon" type="image/png"/><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);}</script><script defer src="/_vercel/insights/script.js"></script></head>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Budget, track expenses and set savings goals with Royal Budgeting Companion. Download the Android APK or launch the local-first web app on mobile, tablet and desktop.">
+  <title>Royal Budgeting Companion | Android &amp; Web App</title>
+  <link rel="canonical" href="https://rbc-website-kappa.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Royal Budgeting Companion">
+  <meta property="og:description" content="Budget, track expenses and build savings with RBC on Android and the web.">
+  <meta property="og:url" content="https://rbc-website-kappa.vercel.app/">
+  <meta property="og:image" content="https://rbc-website-kappa.vercel.app/assets/school-logo.png">
+  <meta property="og:image:alt" content="Royal British College crest">
+  <link href="styles.css" rel="stylesheet">
+  <noscript><style>.stage { display: none; }</style></noscript>
+  <link href="assets/school-logo.png" rel="icon" type="image/png">
+  <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);}</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
 <body><svg aria-hidden="true" class="svg-library" xmlns="http://www.w3.org/2000/svg"><defs>
 <symbol id="wallet" viewbox="0 0 24 24"><path d="M20 8V6a2 2 0 0 0-2-2H5a3 3 0 0 0 0 6h15a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a3 3 0 0 1-3-3V7"></path><path d="M22 13h-5a2 2 0 0 0 0 4h5"></path></symbol>
 <symbol id="income" viewbox="0 0 24 24"><path d="M18 6 6 18M6 7v11h11"></path></symbol><symbol id="expense" viewbox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"></path></symbol>
@@ -11,16 +30,212 @@
 <symbol id="shield" viewbox="0 0 24 24"><path d="m12 2 8 4v6c0 5-8 10-8 10S4 17 4 12V6zM8 12l3 3 5-5"></path></symbol><symbol id="offline" viewbox="0 0 24 24"><path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M9 16a5 5 0 0 1 6 0M12 20h.01M3 3l18 18"></path></symbol><symbol id="users" viewbox="0 0 24 24"><circle cx="9" cy="8" r="3"></circle><path d="M2 21v-3a7 7 0 0 1 14 0v3M17 5a3 3 0 0 1 0 6M19 14a5 5 0 0 1 3 5v2"></path></symbol>
 <symbol id="book" viewbox="0 0 24 24"><path d="M12 6c-3-3-6-3-10-2v15c4-1 7-1 10 2 3-3 6-3 10-2V4c-4-1-7-1-10 2zM12 6v15"></path></symbol><symbol id="briefcase" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="7"></rect><path d="M8 7V4h8v3M3 13h18M12 11v4"></path></symbol><symbol id="utensils" viewbox="0 0 24 24"><path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18M19 3c-4 3-5 6-5 10h5M19 3v18"></path></symbol><symbol id="bus" viewbox="0 0 24 24"><rect height="15" rx="3" width="18" x="3" y="4"></rect><path d="M3 12h18M8 4v8M16 4v8M6 19v2M18 19v2M7 15h.01M17 15h.01"></path></symbol><symbol id="eye" viewbox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle></symbol><symbol id="arrow" viewbox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"></path></symbol><symbol id="download-icon" viewbox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"></path></symbol><symbol id="phone" viewbox="0 0 24 24"><rect height="20" rx="3" width="12" x="6" y="2"></rect><path d="M10 18h4"></path></symbol><symbol id="check" viewbox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></symbol><symbol id="menu" viewbox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"></path></symbol><symbol id="lock" viewbox="0 0 24 24"><rect height="11" rx="2" width="16" x="4" y="10"></rect><path d="M8 10V6a4 4 0 0 1 8 0v4M12 14v3"></path></symbol><symbol id="settings" viewbox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"></path><circle cx="12" cy="12" r="8"></circle></symbol><symbol id="wifi" viewbox="0 0 24 24"><path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M9 16a5 5 0 0 1 6 0M12 20h.01"></path></symbol><symbol id="battery" viewbox="0 0 24 24"><rect height="10" rx="2" width="18" x="2" y="7"></rect><path d="M22 10v4M5 10h12v4H5z"></path></symbol><symbol id="target" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle><circle cx="12" cy="12" r="1"></circle></symbol>
 </defs></svg><a class="skip" href="#main">Skip to content</a>
-<header class="nav"><div aria-hidden="true" class="reading-progress"></div><div class="wrap nav-inner"><a aria-label="RBC home" class="brand" href="#top"><img alt="Royal British College crest" src="assets/school-logo.png"/><span><strong>RBC</strong><small>Royal Budgeting Companion</small></span></a><nav aria-label="Main navigation" class="nav-links" id="navigation"><a href="#about">About</a><a href="#features">Features</a><a href="#how">Getting started</a><a href="#faq">FAQ</a><a class="nav-download" href="#download">Download</a></nav><a class="btn primary" data-apk="" download="RBC.apk" href="https://l1wigf5nz0zallyr.public.blob.vercel-storage.com/RBC.apk?download=1">Get the app <svg aria-hidden="true" class="icon"><use href="#arrow"></use></svg></a><button aria-controls="navigation" aria-expanded="false" aria-label="Open navigation" class="nav-toggle"><svg aria-hidden="true" class="icon"><use href="#menu"></use></svg></button></div></header>
-<main id="main">
-<section class="hero" id="top"><div class="wrap hero-grid"><div class="hero-copy"><p class="section-label">Royal British College · Community project</p><h1>Manage your<br/>everyday budget.</h1><p>Keep track of your allowance or salary, manage everyday expenses and save for the things you need. RBC is designed for students, teachers and school personnel.</p><div class="actions"><a class="btn primary" data-apk="" download="RBC.apk" href="https://l1wigf5nz0zallyr.public.blob.vercel-storage.com/RBC.apk?download=1"><svg aria-hidden="true" class="icon"><use href="#download-icon"></use></svg> Get RBC for Android</a><a class="text-link" href="#features">Explore the app <svg aria-hidden="true" class="icon"><use href="#arrow"></use></svg></a></div><p class="hero-note">No online account required. Core tools work offline.</p></div><div class="stage"><div aria-label="Interactive illustrative app preview" class="phone"><div class="status"><span>9:41</span><span><svg class="icon"><use href="#wifi"></use></svg> <svg class="icon"><use href="#battery"></use></svg></span></div><div class="phone-content" id="phone-content" role="tabpanel"></div><div aria-label="Preview screens" class="phone-tabs" role="tablist"></div></div><p class="phone-caption">Interactive preview with sample data. Tap a tab to explore.</p></div></div></section>
+<header class="nav">
+  <div aria-hidden="true" class="reading-progress"></div>
+  <div class="wrap nav-inner">
+    <a aria-label="RBC home" class="brand" href="#top">
+      <img alt="Royal British College crest" src="assets/school-logo.png" width="42" height="42">
+      <span><strong>RBC</strong><small>Royal Budgeting Companion</small></span>
+    </a>
+    <nav aria-label="Main navigation" class="nav-links" id="navigation">
+      <a href="#platforms">Platforms</a>
+      <a href="#features">Features</a>
+      <a href="#download">Installation</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn primary" href="https://rbc-app-companion.vercel.app/">Launch Web App <svg aria-hidden="true" class="icon"><use href="#arrow"></use></svg></a>
+    <button type="button" aria-controls="navigation" aria-expanded="false" aria-label="Open navigation" class="nav-toggle">
+      <svg aria-hidden="true" class="icon"><use href="#menu"></use></svg>
+    </button>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="section-label">Royal British College · Community project</p>
+        <h1>Manage your everyday budget.</h1>
+        <p>Track your allowance or salary, plan everyday spending and save for what matters. Built for students, teachers and school personnel.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://rbc-app-companion.vercel.app/">Launch Web App <svg aria-hidden="true" class="icon"><use href="#arrow"></use></svg></a>
+          <a class="btn secondary" data-apk download="RBC.apk" href="https://l1wigf5nz0zallyr.public.blob.vercel-storage.com/RBC.apk?download=1"><svg aria-hidden="true" class="icon"><use href="#download-icon"></use></svg> Download Android</a>
+        </div>
+        <p class="hero-note">Use RBC in your browser or install the Android APK. No online account required.</p>
+      </div>
+      <div class="stage">
+        <div aria-label="Interactive illustrative app preview" class="phone" role="group">
+          <div class="status" aria-hidden="true"><span>9:41</span><span><svg class="icon"><use href="#wifi"></use></svg> <svg class="icon"><use href="#battery"></use></svg></span></div>
+          <div class="phone-content" id="phone-content" role="tabpanel" tabindex="0"></div>
+          <div aria-label="Preview screens" class="phone-tabs" role="tablist"></div>
+        </div>
+        <p class="phone-caption">Illustrative preview with sample data. Select a tab to explore.</p>
+      </div>
+    </div>
+  </section>
 <div class="trust"><div class="wrap"><div class="trust-item"><svg aria-hidden="true" class="icon"><use href="#offline"></use></svg> Offline budgeting</div><div class="trust-item"><svg aria-hidden="true" class="icon"><use href="#lock"></use></svg> Local financial records</div><div class="trust-item"><svg aria-hidden="true" class="icon"><use href="#users"></use></svg> Voluntary participation</div></div></div>
+<section class="soft" id="platforms">
+  <div class="wrap section-grid">
+    <div class="intro reveal">
+      <p class="section-label">Platform availability</p>
+      <h2>Use RBC on your device</h2>
+      <p>The Android APK is a native app. The web app runs in a browser and can be installed where your browser supports it.</p>
+    </div>
+    <div class="objective-list platform-list reveal">
+      <article class="objective">
+        <h3>Android</h3>
+        <p>Install the native APK on an Android phone or tablet, or use the web app in your browser.</p>
+        <a class="text-link" data-apk download="RBC.apk" href="https://l1wigf5nz0zallyr.public.blob.vercel-storage.com/RBC.apk?download=1">Download Android APK <svg aria-hidden="true" class="icon"><use href="#arrow"></use></svg></a>
+      </article>
+      <article class="objective">
+        <h3>iPhone</h3>
+        <p>Open the web app in Safari and add it to your Home Screen for quick access.</p>
+        <a class="text-link" href="#install-ios">Safari instructions <svg aria-hidden="true" class="icon"><use href="#arrow"></use></svg></a>
+      </article>
+      <article class="objective">
+        <h3>Tablet</h3>
+        <p>Use the web app in Safari on iPad or in a supported browser on an Android tablet.</p>
+        <a class="text-link" href="#install-web">Tablet instructions <svg aria-hidden="true" class="icon"><use href="#arrow"></use></svg></a>
+      </article>
+      <article class="objective">
+        <h3>Desktop</h3>
+        <p>Open RBC in a browser on your laptop or desktop. Supported browsers can install the web app in its own window.</p>
+        <a class="text-link" href="#install-web">Desktop instructions <svg aria-hidden="true" class="icon"><use href="#arrow"></use></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section id="about"><div class="wrap section-grid"><div class="intro reveal"><p class="section-label">About the project</p><h2>Financial awareness in everyday life.</h2><p>Royal Budgeting Companion grew out of a proposed school community action plan. It provides a practical way for members of Royal British College to understand their spending, plan ahead and develop responsible financial habits.</p></div><div class="objective-list reveal"><div class="objective"><h3>Track money</h3><p>Keep a clear record of money received.</p></div><div class="objective"><h3>Manage expenses</h3><p>Understand where money goes and plan spending.</p></div><div class="objective"><h3>Set savings goals</h3><p>Work toward realistic personal targets.</p></div><div class="objective"><h3>Build financial awareness</h3><p>Review budgets regularly and develop responsible habits.</p></div></div></div></section>
-<section class="soft" id="features"><div class="wrap section-grid"><div class="intro reveal"><p class="section-label">The application</p><h2>What you can do in RBC</h2><p>The app brings the five core tools from the original proposal into one simple interface.</p></div><div class="feature-list reveal"><article class="feature"><svg aria-hidden="true" class="icon"><use href="#income"></use></svg><div><h3>Income tracker</h3><p>Record allowance, salary and other money received.</p></div></article><article class="feature"><svg aria-hidden="true" class="icon"><use href="#expense"></use></svg><div><h3>Expense tracker</h3><p>Log meals, transport, bills and other expenses. Review or edit past entries.</p></div></article><article class="feature"><svg aria-hidden="true" class="icon"><use href="#grid"></use></svg><div><h3>Budget categories</h3><p>Separate needs, wants and other spending, personalize categories and set limits.</p></div></article><article class="feature"><svg aria-hidden="true" class="icon"><use href="#target"></use></svg><div><h3>Savings goals</h3><p>Choose a target, set money aside and follow your progress.</p></div></article><article class="feature"><svg aria-hidden="true" class="icon"><use href="#pie"></use></svg><div><h3>Budget summary</h3><p>Review income, expenses, savings and available balance, with spending insights.</p></div></article></div></div></section>
+<section class="soft" id="features">
+  <div class="wrap section-grid">
+    <div class="intro reveal">
+      <p class="section-label">The application</p>
+      <h2>What you can do in RBC</h2>
+      <p>Keep track of your money and build a habit of reviewing where it goes.</p>
+      <a class="text-link section-action" href="#how">Try a sample budget <svg aria-hidden="true" class="icon"><use href="#arrow"></use></svg></a>
+    </div>
+    <div class="feature-list reveal">
+      <article class="feature">
+        <svg aria-hidden="true" class="icon"><use href="#grid"></use></svg>
+        <div><h3>Budgeting</h3><p>Set daily, weekly or monthly limits and check how much you have left to spend.</p></div>
+      </article>
+      <article class="feature">
+        <svg aria-hidden="true" class="icon"><use href="#expense"></use></svg>
+        <div><h3>Expense and income tracking</h3><p>Record expenses, allowance or salary and review past entries by date or category.</p></div>
+      </article>
+      <article class="feature">
+        <svg aria-hidden="true" class="icon"><use href="#target"></use></svg>
+        <div><h3>Savings goals</h3><p>Pick a target, record what you set aside and follow your progress.</p></div>
+      </article>
+      <article class="feature">
+        <svg aria-hidden="true" class="icon"><use href="#pie"></use></svg>
+        <div><h3>Financial insights</h3><p>Compare income and expenses, see spending trends and review needs, wants and other spending.</p></div>
+      </article>
+      <article class="feature">
+        <svg aria-hidden="true" class="icon"><use href="#book"></use></svg>
+        <div><h3>Financial literacy</h3><p>Use the guided tour and budgeting tips to practice reviewing your balance, spending and goals.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
 <section id="community"><div class="wrap"><div class="intro reveal"><p class="section-label">Who it is for</p><h2>For the school community</h2><p>Choose the role and categories that fit your own routine.</p></div><div class="audience-grid reveal"><article class="person"><h3>Students</h3><p>Plan allowance, transportation, meals, school supplies and personal savings.</p></article><article class="person"><h3>Teachers</h3><p>Organize salary-based budgets, daily expenses, bills and savings goals.</p></article><article class="person"><h3>School personnel</h3><p>Manage household and work-related expenses, income and monthly plans.</p></article></div></div></section>
 <section class="soft" id="how"><div class="wrap how-grid"><div class="reveal"><div class="intro"><p class="section-label">Getting started</p><h2>Your first budget</h2><p>Choose your role, then record money as you receive or spend it. Starting funds are optional.</p></div><div class="steps"><div class="step"><span class="step-num">1</span><div><h3>Choose your user type</h3><p>Select student, teacher or other school staff to see relevant categories.</p></div></div><div class="step"><span class="step-num">2</span><div><h3>Enter your income</h3><p>Record allowance, salary or another income source.</p></div></div><div class="step"><span class="step-num">3</span><div><h3>Add your expenses</h3><p>Assign your spending to categories that make sense for you.</p></div></div><div class="step"><span class="step-num">4</span><div><h3>Set a savings goal</h3><p>Choose a realistic target and monitor your progress.</p></div></div><div class="step"><span class="step-num">5</span><div><h3>Review your summary</h3><p>Check your remaining balance and adjust the next budget.</p></div></div></div></div><div class="calculator reveal"><p class="section-label">Try a sample budget</p><h3>Try a monthly budget</h3><p>Change the amounts in this example from the project proposal.</p><div class="calc-fields"><label>Income <span class="money-input">₱<input aria-label="Sample income in pesos" id="income-input" inputmode="decimal" type="text" value="5000"/></span></label><label>Expenses <span class="money-input">₱<input aria-label="Sample expenses in pesos" id="expense-input" inputmode="decimal" type="text" value="3500"/></span></label><label>Savings set aside <span class="money-input">₱<input aria-label="Sample savings in pesos" id="saving-input" inputmode="decimal" type="text" value="500"/></span></label></div><div class="result"><small>Remaining available balance</small><output aria-live="polite" id="calc-result">₱1,000.00</output><p id="calc-explanation">Income − expenses − savings</p></div><div class="calc-footer"><p>Illustrative only. Nothing is saved or sent.</p><button class="text-btn" id="reset-calc">Reset example</button></div></div></div></section>
-<section id="privacy"><div class="wrap section-grid"><div class="intro reveal"><p class="section-label">Privacy &amp; responsible use</p><h2>Your records are personal.</h2><p>RBC is an educational budgeting aid. It is not a bank, payroll system, payment service or substitute for professional financial advice.</p></div><div class="privacy-items reveal"><div class="privacy-row"><svg aria-hidden="true" class="icon"><use href="#lock"></use></svg><div><strong>Local storage</strong><p>Personal financial records are stored on your device by design.</p></div></div><div class="privacy-row"><svg aria-hidden="true" class="icon"><use href="#users"></use></svg><div><strong>Voluntary use</strong><p>Students, teachers and staff are not required to disclose their personal finances.</p></div></div><div class="privacy-row"><svg aria-hidden="true" class="icon"><use href="#shield"></use></svg><div><strong>School feedback</strong><p>Any trial feedback should focus on usability rather than sensitive financial details.</p></div></div></div></div></section>
-<section class="soft" id="faq"><div class="wrap section-grid"><div class="intro reveal"><h2>Frequently asked questions</h2><p>What to know before using the application.</p></div><div class="faq-list reveal"><details><summary>Who can use it?</summary><p>Students, teachers and other school personnel. Participation is voluntary, and categories can be personalized for different needs.</p></details><details><summary>Do I need an internet connection or an account?</summary><p>RBC is designed as a local-first budgeting app with no required online account. Core budgeting tools are intended for offline use after installation.</p></details><details><summary>Does RBC move or hold my money?</summary><p>No. RBC records and organizes personal budgeting information. Savings allocations in RBC are records, not deposits into a bank or electronic wallet.</p></details><details><summary>How can I install the app?</summary><p>Download the APK directly from this website and open it on your Android phone. Android may request permission to install from your browser or file manager. Keep Play Protect enabled.</p></details><details><summary>How will the project be evaluated?</summary><p>The proposed school action plan includes coordination with school representatives, an orientation, a voluntary trial and feedback to guide improvements.</p></details></div></div></section>
-<section class="download" id="download"><div class="wrap download-grid"><div class="reveal"><div class="download-brand"><img alt="Royal British College crest" src="assets/school-logo.png"/><div><h3>RBC</h3><p>Royal Budgeting Companion</p></div></div><h2>Download for Android</h2><p>Download the Android application directly to your phone. No online account is required.</p><p class="download-meta">Android APK · Direct distribution · No online account</p><div class="actions"><a class="btn primary" data-apk="" download="RBC.apk" href="https://l1wigf5nz0zallyr.public.blob.vercel-storage.com/RBC.apk?download=1"><svg aria-hidden="true" class="icon"><use href="#download-icon"></use></svg> Download RBC for Android</a></div><p class="download-note" id="download-status" role="status">APK availability depends on the published file. Android may ask for installation permission.</p></div><div class="install reveal"><h3>Installation guide</h3><ol><li>Tap Download RBC for Android to download the APK.</li><li>Download and open the file on your Android phone.</li><li>Android may request permission to install apps from that source. Review the prompt and install only if you trust the file.</li><li>Open RBC and complete the short setup.</li></ol><p>Keep Google Play Protect enabled. If it flags the app as harmful, do not install it; report the warning to the project maintainer.</p></div></div></section>
-</main><footer class="footer"><div class="wrap"><div class="footer-inner"><a aria-label="RBC home" class="brand" href="#top"><img alt="Royal British College crest" src="assets/school-logo.png"/><span><strong>RBC</strong><small>Royal Budgeting Companion</small></span></a><nav aria-label="Footer navigation" class="footer-links"><a href="#about">About</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a></nav></div><p class="legal">2026 · Royal Budgeting Companion · A student-led school community initiative.</p></div></footer>
+<section id="privacy">
+  <div class="wrap section-grid">
+    <div class="intro reveal">
+      <p class="section-label">Privacy &amp; offline use</p>
+      <h2>Your records stay with you</h2>
+      <p>RBC stores financial records in the Android app or the browser profile you use. No online account is required.</p>
+    </div>
+    <div class="privacy-items reveal">
+      <div class="privacy-row">
+        <svg aria-hidden="true" class="icon"><use href="#offline"></use></svg>
+        <div><strong>Using RBC offline</strong><p>The Android app works offline once installed. For the web app, first open it online, wait for offline setup under More, then reload when prompted. You can then use core budgeting tools offline on that browser profile.</p></div>
+      </div>
+      <div class="privacy-row">
+        <svg aria-hidden="true" class="icon"><use href="#lock"></use></svg>
+        <div><strong>Transfer a backup manually</strong><p>Export a JSON backup from RBC, move it to the other device and restore it there. Android and the web app keep separate local records and do not sync automatically. A restore replaces the destination’s records, so download a backup there first if you need to keep them.</p></div>
+      </div>
+      <div class="privacy-row">
+        <svg aria-hidden="true" class="icon"><use href="#shield"></use></svg>
+        <div><strong>Keep a copy you can find</strong><p>Clearing app or browser data can remove your records. Keep downloaded backups somewhere private since they contain readable financial information.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="faq">
+  <div class="wrap section-grid">
+    <div class="intro reveal"><h2>Frequently asked questions</h2></div>
+    <div class="faq-list reveal">
+      <details><summary>Do I need an online account?</summary><p>No. RBC asks you to set up a local profile. Participation is voluntary.</p></details>
+      <details><summary>Is there an iPhone app to download?</summary><p>Use the RBC web app in Safari on iPhone. Follow the <a class="inline-link" href="#install-ios">Safari installation instructions</a> to put it on your Home Screen.</p></details>
+      <details><summary>Can I use RBC without internet?</summary><p>Yes. Install the Android app first, or prepare the web app offline while connected and follow its reload prompt.</p></details>
+      <details><summary>Will my records appear on another device?</summary><p>They stay in the app or browser profile where you saved them. Use a <a class="inline-link" href="#privacy">manual backup transfer</a> to move them.</p></details>
+      <details><summary>Does RBC move or hold money?</summary><p>No. RBC is an educational budgeting tool. When you record money set aside for a goal, RBC updates your records only.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="download" id="download">
+  <div class="wrap download-grid">
+    <div class="reveal">
+      <div class="download-brand">
+        <img alt="Royal British College crest" src="assets/school-logo.png" width="62" height="62" loading="lazy" decoding="async">
+        <div><h3>RBC</h3><p>Royal Budgeting Companion</p></div>
+      </div>
+      <h2>Get started with RBC</h2>
+      <p>Open the web app, or download the APK to install RBC on Android.</p>
+      <dl class="release-versions">
+        <div><dt>Android APK</dt><dd>Version 1.0.0, build 3</dd></div>
+        <div><dt>Web app</dt><dd>Version 0.7.0</dd></div>
+      </dl>
+      <div class="actions">
+        <a class="btn primary" href="https://rbc-app-companion.vercel.app/">Launch Web App <svg aria-hidden="true" class="icon"><use href="#arrow"></use></svg></a>
+        <a class="btn secondary" data-apk download="RBC.apk" href="https://l1wigf5nz0zallyr.public.blob.vercel-storage.com/RBC.apk?download=1"><svg aria-hidden="true" class="icon"><use href="#download-icon"></use></svg> Download Android</a>
+      </div>
+      <p class="download-note" id="download-status" role="status">Android may ask for permission to install the APK. Keep Play Protect enabled.</p>
+    </div>
+    <div class="install reveal" aria-label="Installation by platform">
+      <div class="install-option" id="install-android">
+        <h3>Android APK</h3>
+        <ol>
+          <li>Download and open the APK on your Android phone or tablet.</li>
+          <li>If Android prompts you, allow installation from the browser or file manager you used. Keep Google Play Protect enabled.</li>
+          <li>Open RBC and complete setup.</li>
+        </ol>
+      </div>
+      <div class="install-option" id="install-ios">
+        <h3>iPhone or iPad · Safari</h3>
+        <ol>
+          <li>Open the RBC web app in Safari.</li>
+          <li>Tap <strong>Share</strong>, then <strong>Add to Home Screen</strong>.</li>
+          <li>Turn on <strong>Open as Web App</strong> if Safari offers it, then tap <strong>Add</strong>.</li>
+        </ol>
+      </div>
+      <div class="install-option" id="install-web">
+        <h3>Android browser, tablet or desktop</h3>
+        <ol>
+          <li>Launch RBC in a supported browser.</li>
+          <li>Use <strong>Install RBC</strong> in the app or the browser’s install option if available. You can also keep using RBC in the browser.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-inner">
+      <a aria-label="RBC home" class="brand" href="#top">
+        <img alt="Royal British College crest" src="assets/school-logo.png" width="42" height="42" loading="lazy" decoding="async">
+        <span><strong>RBC</strong><small>Royal Budgeting Companion</small></span>
+      </a>
+      <nav aria-label="Footer navigation" class="footer-links">
+        <a href="#about">About</a><a href="#platforms">Platforms</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a>
+      </nav>
+    </div>
+    <p class="legal">2026 · Royal Budgeting Companion · A student-led school community initiative.</p>
+  </div>
+</footer>
 <script defer="" src="script.js"></script></body></html>

@@ -2,6 +2,8 @@
 
 This is the existing Royal Minimal redesign, split into HTML, CSS and JavaScript. The original crest is stored locally. No build or npm install is needed.
 
+The site links to the [production PWA](https://rbc-app-companion.vercel.app/) independently of the Android download. Update the displayed versions in `index.html` when a release changes. Read the Android version and build number from the published APK and the browser version from **More → About** in the production web app.
+
 ## Where the APK lives
 
 The signed APK is hosted on Vercel Blob (public store `rbc-apk`, id `store_l1wIGF5nz0zAllyR`), not served from this folder. All three download buttons point at the blob URL in `index.html`:
@@ -25,7 +27,7 @@ Keep `downloads/RBC.apk` locally as the upload source. It is excluded from git a
 3. Bump `?v=2` (then `?v=3`, …) on the three links in `index.html` so browsers and the CDN pick up the new file; blob URLs are cached for 30 days by default.
 4. Confirm the blob URL answers `HEAD` with 200, `application/vnd.android.package-archive` and the expected byte size before publishing.
 
-The page checks each download link with a HEAD request when served over HTTP(S); no APK is fetched until the user clicks. The blob store sends `Access-Control-Allow-Origin: *`, so the check works cross-origin; if it cannot run, the links stay usable. A local file preview cannot check availability. Android and browser security warnings can still occur; do not disable Play Protect.
+The page checks each distinct download URL once with a HEAD request when served over HTTP(S). The blob store sends `Access-Control-Allow-Origin: *`, so the check works cross-origin. If the check cannot run, the links stay usable. Use an HTTP preview to check download availability.
 
 ## Local preview
 
